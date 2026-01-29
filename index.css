@@ -1,0 +1,18 @@
+li {
+  font-size: 30px;
+  color: rgb(98, 47, 47);
+}
+button {
+  background-color: rgb(136, 58, 58);
+  color: white;
+  margin-bottom: 100px;
+}
+body {
+  background-color: rgb(239, 139, 139);
+}
+
+#clickColor {
+  background-color: rgb(134, 17, 17);
+  width: 200px;
+  height: 200px;
+}
